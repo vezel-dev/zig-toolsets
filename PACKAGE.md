@@ -2,8 +2,9 @@
 
 This project packs and distributes the [Zig](https://ziglang.org) compiler and
 standard library in a set of NuGet packages for each platform that .NET runs on.
-These packages are mainly used by the [Zig SDK](https://docs.vezel.dev/zig-sdk)
-but can also be used by other projects.
+These packages are mainly used by the
+[Zig SDK](https://vezel.gitbook.io/zig-sdk) but can also be used by other
+projects.
 
 * For every official release of Zig, a set of NuGet packages with the name
   pattern `Vezel.Zig.Toolsets.<rid>` is published, where `<rid>` is replaced

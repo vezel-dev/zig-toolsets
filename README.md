@@ -19,7 +19,6 @@
 [![Build](https://img.shields.io/github/actions/workflow/status/vezel-dev/zig-toolsets/build.yml?branch=master)](https://github.com/vezel-dev/zig-toolsets/actions/workflows/build.yml)
 [![Discussions](https://img.shields.io/github/discussions/vezel-dev/zig-sdk?color=teal)](https://github.com/vezel-dev/zig-sdk/discussions)
 [![Discord](https://img.shields.io/badge/discord-chat-7289da?logo=discord)](https://discord.gg/wtzCfaX2Nj)
-[![Zulip](https://img.shields.io/badge/zulip-chat-394069?logo=zulip)](https://vezel.zulipchat.com)
 
 </div>
 
@@ -27,8 +26,9 @@
 
 This project packs and distributes the [Zig](https://ziglang.org) compiler and
 standard library in a set of NuGet packages for each platform that .NET runs on.
-These packages are mainly used by the [Zig SDK](https://docs.vezel.dev/zig-sdk)
-but can also be used by other projects.
+These packages are mainly used by the
+[Zig SDK](https://vezel.gitbook.io/zig-sdk) but can also be used by other
+projects.
 
 * For every official release of Zig, a set of NuGet packages with the name
   pattern `Vezel.Zig.Toolsets.<rid>` is published, where `<rid>` is replaced
